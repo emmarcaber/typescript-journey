@@ -4,7 +4,6 @@ In TypeScript, they offer the added advantage of type safety, ensuring that once
 is defined to hold a particular type of data, it will always maintain that type.
 */
 
-
 /*
 Defining Arrays:
     Arrays can be defined in TypeScript using either 
@@ -13,7 +12,7 @@ Defining Arrays:
 let names: string[] = ["Alice", "Bob", "Charlie"]; // Using array type syntax
 let ids: Array<number> = [1, 2, 3, 4, 5]; // Using generic array type
 console.log(names); // ["Alice", "Bob", "Charlie"]
-console.log(ids);   // [1, 2, 3, 4, 5]
+console.log(ids); // [1, 2, 3, 4, 5]
 
 /*
 Adding and Removing Elements:
@@ -25,11 +24,11 @@ Adding and Removing Elements:
     4. shift(): Removes the first element.
 */
 let colors: string[] = ["red", "blue"];
-colors.push("yellow");   // ["red", "blue", "yellow"]
+colors.push("yellow"); // ["red", "blue", "yellow"]
 colors.unshift("green"); // ["green", "red", "blue", "yellow"]
-colors.pop();            // ["green", "red", "blue"]
-colors.shift();          // ["red", "blue"]
-console.log(colors);     // ["red", "blue"]
+colors.pop(); // ["green", "red", "blue"]
+colors.shift(); // ["red", "blue"]
+console.log(colors); // ["red", "blue"]
 
 /*
 Accessing and Modifying Elements:
@@ -38,9 +37,8 @@ Accessing and Modifying Elements:
 */
 let fruits: string[] = ["apple", "orange", "banana"];
 console.log(fruits[1]); // "orange"
-fruits[1] = "grape";    // ["apple", "grape", "banana"]
-console.log(fruits);    // ["apple", "grape", "banana"]
-
+fruits[1] = "grape"; // ["apple", "grape", "banana"]
+console.log(fruits); // ["apple", "grape", "banana"]
 
 /*
 Finding Elements:
@@ -52,14 +50,12 @@ console.log(pets.indexOf("cat")); // 1
 console.log(pets.indexOf("dog")); // 0
 console.log(pets.includes("bird")); // false
 
-
 /*
 Array Length:
     The length property provides the number of elements in an array.
 */
 let digits: number[] = [1, 2, 3, 4, 5];
 console.log(digits.length); // 5
-
 
 /*
 Exercise

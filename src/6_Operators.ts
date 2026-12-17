@@ -4,7 +4,6 @@ This can range from simple arithmetic calculations to more complex logical evalu
 Understanding these operators is essential to writing robust and efficient TypeScript code.
 */
 
-
 /*
 Arithmetic Operators:
     Arithmetic operators allow you to perform mathematical operations between numbers.
@@ -30,7 +29,6 @@ console.log(quotient); // 4
 const remainder = 10 % 3; // 1
 console.log(remainder); // 1
 
-
 /*
 Logical Operators:
     Logical operators allow you to combine multiple conditions.
@@ -44,11 +42,10 @@ const inPajamas = false;
 const wantsToEat = false;
 const isBored = false;
 
-// I should go outside if I am home, not in pajamas, and 
+// I should go outside if I am home, not in pajamas, and
 // either I want to eat or I am bored
-const shouldGoOutside = isHome && ! inPajamas && (wantsToEat || isBored);
+const shouldGoOutside = isHome && !inPajamas && (wantsToEat || isBored);
 console.log(shouldGoOutside); // false
-
 
 /*
 Comparison Operators:
@@ -66,7 +63,6 @@ Comparison Operators:
 const number = 5;
 const between = number > 3 && number < 7; // true
 console.log(between); // true
-
 
 /*
 Exercise:

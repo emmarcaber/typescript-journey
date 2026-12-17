@@ -5,16 +5,15 @@ The function add receives two numbers and returns a number. The function defines
 and its return value using the : operator.
 */
 function add(a: number, b: number): number {
-    return a + b;
+  return a + b;
 }
-
 
 /*
 Arrow functions can also have typed parameters and return values. In this example, the arrow function multiply receives two numbers and returns a number.
 */
 const multiply = (a: number, b: number): number => {
-    return a * b;
-}
+  return a * b;
+};
 
 /*
 Arrow functions in TypeScript differ from regular functions when used in objects 

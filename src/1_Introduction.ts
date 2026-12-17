@@ -1,5 +1,4 @@
-const name = "John"
+const name = "John";
 
-const message : string = `Hello, ${name}`;
+const message: string = `Hello, ${name}`;
 console.log(message);
-

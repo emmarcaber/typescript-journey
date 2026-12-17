@@ -9,7 +9,7 @@ for Loop:
     It's perfect for cases where you know in advance how many iterations you need.
 */
 for (let i = 0; i < 5; i++) {
-    console.log(i);
+  console.log(i);
 }
 
 /*
@@ -17,9 +17,9 @@ for ...of Loop:
     Ideal for iterating over elements in arrays or other iterable objects, 
     the for...of loop offers simplicity.
 */
-const fruits = ['apple', 'banana', 'cherry'];
+const fruits = ["apple", "banana", "cherry"];
 for (const fruit of fruits) {
-    console.log(fruit);
+  console.log(fruit);
 }
 
 /*
@@ -28,13 +28,13 @@ for ...in Loop:
     making it suitable for object property traversal.
 */
 const person = {
-    name: 'John',
-    age: 30,
-    city: 'New York'
-}
+  name: "John",
+  age: 30,
+  city: "New York",
+};
 
 for (const key in person) {
-    console.log(`${key}: ${person[key as keyof typeof person]}`);
+  console.log(`${key}: ${person[key as keyof typeof person]}`);
 }
 
 /*
@@ -44,8 +44,8 @@ while and do ... while Loops:
 */
 let count = 0;
 while (count < 3) {
-    console.log(count);
-    count++;
+  console.log(count);
+  count++;
 }
 
 /*
@@ -60,16 +60,16 @@ const books = {
 */
 
 interface Books {
-    [title: string]: string;
+  [title: string]: string;
 }
 
 const books: Books = {
-    "TypeScript Basics": "T. Author",
-    "Advanced TypeScript": "A. Expert",
-    "TypeScript Projects": "P. Builder"
+  "TypeScript Basics": "T. Author",
+  "Advanced TypeScript": "A. Expert",
+  "TypeScript Projects": "P. Builder",
 };
 
 // Your code here
 for (const title in books) {
-    console.log(`${title}: ${books[title]}`);   
+  console.log(`${title}: ${books[title]}`);
 }

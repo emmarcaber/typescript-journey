@@ -7,21 +7,20 @@ Basic Types in TypeScript:
     - arrays: For collections of values, denoted by Type[] or Array<Type>.
 */
 
-let name : string = "John"; // string type
-let sampleNumber : number = 25; // number type
-let isStudent : boolean = true; // boolean type
-let hobbies : string[] = ["Reading", "Gaming", "Coding"]; // array of strings
+let name: string = "John"; // string type
+let sampleNumber: number = 25; // number type
+let isStudent: boolean = true; // boolean type
+let hobbies: string[] = ["Reading", "Gaming", "Coding"]; // array of strings
 
 let stringOrNumber = "this is a string"; // inferred as string
 console.log(typeof stringOrNumber); // string
-
 
 /*
 Union Types:
     Union types allow a variable to hold more than one type. 
     You can define a union type using the pipe (|) symbol.
 */
-let numberOrNull : number | null;
+let numberOrNull: number | null;
 
 // these assignments will work
 numberOrNull = 3;
@@ -29,7 +28,6 @@ numberOrNull = null;
 
 // this is not allowed in TypeScript
 // numberOrNull = "invalid assignment"; // Error: Type 'string' is not assignable to type 'number | null'.
-
 
 // Declaring Variables
 
@@ -48,7 +46,6 @@ Using const:
 const pi: number = 3.14;
 // pi = 3.14159; // Error: Cannot assign to 'pi' because it is a constant.
 
-
 // Types
 
 /*
@@ -66,7 +63,7 @@ String:
     Represents a sequence of characters. TypeScript, like JavaScript, uses double quotes (") or single quotes (') to surround string data.
 */
 let color: string = "blue";
-color = 'red'; // Both single and double quotes are acceptable.
+color = "red"; // Both single and double quotes are acceptable.
 
 /*
 Boolean:
@@ -82,7 +79,6 @@ Any:
 let notSure: any = 4;
 notSure = "maybe a string instead";
 notSure = false;
-
 
 /*
 Exercise:

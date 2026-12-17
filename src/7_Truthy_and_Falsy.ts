@@ -50,7 +50,6 @@ The logical not operator forces TypeScript to turn the variable into a boolean v
 and using it twice will flip the condition to true if it is truthy and false otherwise.
 */
 
-
 /*
 The nullish coalescing operator (??)
 TypeScript allows to return a "fallback" value if the left side of the operator is either null or undefined. 
@@ -67,7 +66,6 @@ console.log(applesOrOranges); // 0
 // will be set to 3 since apples is falsy
 const numberOfOrangesCountOrPearsCount = orangesCount ?? pearsCount;
 console.log(numberOfOrangesCountOrPearsCount); // 3
-
 
 /*
 Exercise:
