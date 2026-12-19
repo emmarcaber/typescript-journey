@@ -4,5 +4,5 @@ This is useful for modules which export a single class or function.
 */
 
 export default function Component() {
-    return "Hello, I am a component!";
+  return "Hello, I am a component!";
 }
